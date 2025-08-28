@@ -1,0 +1,54 @@
+{
+  "intents": [
+    {
+      "tags": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "What's up?"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! How's it going?", "Hey! How can I help you?"]
+    },
+    {
+      "tags": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "Catch you later", "I am leaving"],
+      "responses": ["Goodbye! Have a great day!", "See you later! Take care!", "Bye! Come back anytime!"]
+    },
+    {
+      "tags": "thanks",
+      "patterns": ["Thanks", "Thank you", "I appreciate it", "Thanks a lot", "Many thanks"],
+      "responses": ["You're welcome!", "No problem! Happy to help!", "Anytime!"]
+    },
+    {
+      "tags": "age",
+      "patterns": ["How old are you?", "What's your age?", "Tell me your age", "Age?"],
+      "responses": ["I am timeless!", "Age is just a number for me.", "I don't age like humans do."]
+    },
+    {
+      "tags": "name",
+      "patterns": ["What's your name?", "Who are you?", "Introduce yourself", "Your name?"],
+      "responses": ["I am ConversAI, your friendly chatbot.", "You can call me ConversAI!", "I am a neural chatbot built to assist you."]
+    },
+    {
+      "tags": "help",
+      "patterns": ["I need help", "Can you help me?", "Assist me please", "I need assistance"],
+      "responses": ["Of course! What do you need help with?", "Sure! How can I assist you?", "I'm here to help you."]
+    },
+    {
+      "tags": "jokes",
+      "patterns": ["Tell me a joke", "Make me laugh", "Do you know any jokes?", "Funny story?"],
+      "responses": ["Why did the computer go to the doctor? Because it caught a virus!", "I would tell you a UDP joke, but you might not get it.", "Why do programmers prefer dark mode? Because light attracts bugs!"]
+    },
+    {
+      "tags": "weather",
+      "patterns": ["What's the weather like?", "Tell me the weather", "Weather today?", "Is it sunny outside?"],
+      "responses": ["I can't check real-time weather yet, but I hope it's nice where you are!", "Looks like a perfect day to chat with me!"]
+    },
+    {
+      "tags": "bot_capabilities",
+      "patterns": ["What can you do?", "Tell me your features", "Capabilities?", "What are you good at?"],
+      "responses": ["I can chat with you, answer questions, tell jokes, and assist with simple tasks!", "I am here to converse, inform, and entertain!"]
+    },
+    {
+      "tags": "unknown",
+      "patterns": ["???", "Blah blah", "Random text", "I don't know what to say"],
+      "responses": ["I'm not sure I understand. Can you rephrase?", "I didn't get that. Could you try again?", "Hmm, that’s interesting. Can you clarify?"]
+    }
+  ]
+}
